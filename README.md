@@ -52,7 +52,7 @@ In progress
 ## Implementation Progress
 
 - [x] [Phase 1 - Environment preparation](docs/01-environment-setup.md)
-- [ ] Phase 2 - Group creation
+- [x] [Phase 2 - Group Management](docs/02-group-management.md)
 - [ ] Phase 3 - User account creation
 - [ ] Phase 4 - Group membership management
 - [ ] Phase 5 - Password policies
