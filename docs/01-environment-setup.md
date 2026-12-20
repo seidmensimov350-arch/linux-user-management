@@ -83,8 +83,7 @@ vmware
 
 ## Verification Screenshot
 
-![RHEL Environment Setup](screenshots/01-environment-setup.png)
-
+![RHEL Environment Setup](screenshots_linux/01-environment-setup.png)
 ## Results
 
 - [x] Administrative access verified
