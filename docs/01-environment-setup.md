@@ -83,7 +83,7 @@ vmware
 
 ## Verification Screenshot
 
-![RHEL Environment Setup](../screenshots/01-environment-setup.png)
+![RHEL Environment Setup](screenshots/01-environment-setup.png)
 
 ## Results
 
