@@ -53,8 +53,8 @@ In progress
 
 - [x] [Phase 1 - Environment preparation](docs/01-environment-setup.md)
 - [x] [Phase 2 - Group Management](docs/02-group-management.md)
-- [ ] Phase 3 - User account creation
-- [ ] Phase 4 - Group membership management
+- [x] [Phase 3 - User Account Management](docs/03-user-management.md)
+- [x] [Phase 4 - Group Membership Management](docs/04-group-memberships.md)
 - [ ] Phase 5 - Password policies
 - [ ] Phase 6 - Account expiration and locking
 - [ ] Phase 7 - Service accounts
