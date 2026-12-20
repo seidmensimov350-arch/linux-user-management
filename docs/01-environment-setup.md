@@ -1,104 +1,19 @@
-# Phase 1 - Environment Setup
+# 01 · RHEL lab environment
 
-## Objective
+I used a VMware Workstation virtual machine to manage local accounts for NovaTech, a fictional company with four departments. I connected over SSH using MobaXterm and ran the administration commands as root.
 
-The objective of this phase is to prepare and verify
-the Linux environment before implementing user and
-access management configurations.
+## Environment at the start of the lab
 
-## Lab Environment
+| Check | Command | Result |
+|---|---|---|
+| Effective user | `whoami` | `root` |
+| Operating system | `cat /etc/redhat-release` | Red Hat Enterprise Linux 10.3 (Coughlan) |
+| Running kernel | `uname -r` | `6.12.0-264.14.1.el10_3.x86_64` |
+| Architecture | `hostnamectl` | x86-64 |
+| Virtualization | `systemd-detect-virt` | `vmware` |
 
-| Component | Details |
-|-----------|---------|
-| Operating System | Red Hat Enterprise Linux 10.3 |
-| OS Codename | Coughlan |
-| Kernel Version | 6.12.0-264.14.1.el10_3.x86_64 |
-| Architecture | x86_64 |
-| Virtualization | VMware Workstation |
-| Hardware Model | VMware20,1 |
-| Remote Access | SSH |
-| Terminal Client | MobaXterm |
-| Administrative User | root |
+## Verification
 
-## 1. Verify Administrative Access
+![Terminal showing the RHEL release, running kernel and VMware detection](screenshots_linux/01-environment-setup.png)
 
-```bash
-whoami
-```
-
-This command displays the effective username
-of the current session.
-
-### Output
-
-```text
-root
-```
-
-## 2. Verify System Information
-
-```bash
-hostnamectl
-```
-
-I used this command to identify the operating system,
-kernel version, hardware model, architecture and
-virtualization environment.
-
-## 3. Check Operating System Version
-
-```bash
-cat /etc/redhat-release
-```
-
-### Output
-
-```text
-Red Hat Enterprise Linux release 10.3 (Coughlan)
-```
-
-## 4. Check Running Kernel Version
-
-```bash
-uname -r
-```
-
-### Output
-
-```text
-6.12.0-264.14.1.el10_3.x86_64
-```
-
-## 5. Verify Virtualization Technology
-
-```bash
-systemd-detect-virt
-```
-
-### Output
-
-```text
-vmware
-```
-
-## Verification Screenshot
-
-![RHEL Environment Setup](screenshots_linux/01-environment-setup.png)
-## Results
-
-- [x] Administrative access verified
-- [x] Operating system version identified
-- [x] Running kernel version verified
-- [x] System architecture identified
-- [x] Virtualization environment confirmed
-
-## Conclusion
-
-The RHEL virtual machine is operational and accessible
-through SSH. Administrative access has been verified,
-and the environment is ready for departmental group
-and user account configuration.
-
-## Next Phase
-
-Phase 2 - Department Group Management
+[Project overview](../README.md) · [Next: Users and groups](02-user-group-management.md)
