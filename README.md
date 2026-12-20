@@ -51,7 +51,7 @@ In progress
 
 ## Implementation Progress
 
-- [ ] Phase 1 - Environment preparation
+- [x] [Phase 1 - Environment preparation](docs/01-environment-setup.md)
 - [ ] Phase 2 - Group creation
 - [ ] Phase 3 - User account creation
 - [ ] Phase 4 - Group membership management
