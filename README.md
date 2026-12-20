@@ -55,7 +55,7 @@ In progress
 - [x] [Phase 2 - Group Management](docs/02-group-management.md)
 - [x] [Phase 3 - User Account Management](docs/03-user-management.md)
 - [x] [Phase 4 - Group Membership Management](docs/04-group-memberships.md)
-- [ ] Phase 5 - Password policies
+- [x] [Phase 5 - Password Policies](docs/05-password-policy.md)
 - [ ] Phase 6 - Account expiration and locking
 - [ ] Phase 7 - Service accounts
 - [ ] Phase 8 - File permissions and ownership
